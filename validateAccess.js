@@ -987,24 +987,6 @@ function formatNameInput(inputElement) {
 formatNameInput(document.getElementById("firstNameInput"));
 formatNameInput(document.getElementById("lastNameInput"));
 
-// Demo function for testing - you can remove this in production
-function setDemoCredentials() {
-  const demoPerson = authorizedPersons[0]; // Use first person in array
-  document.getElementById("firstNameInput").value = demoPerson.firstName;
-  document.getElementById("lastNameInput").value = demoPerson.lastName;
-  document.getElementById("arcNumberInput").value = demoPerson.arcNumber;
-}
-
-// Add demo button (remove in production)
-window.addEventListener("load", function () {
-  const demoBtn = document.createElement("button");
-  demoBtn.textContent = "Try Demo Credentials";
-  demoBtn.style.cssText =
-    "background: #9b59b6; color: white; border: none; padding: 8px 15px; border-radius: 15px; cursor: pointer; margin: 10px; font-size: 12px;";
-  demoBtn.onclick = setDemoCredentials;
-  document.querySelector(".access-form").appendChild(demoBtn);
-});
-
 // Add event listener to reveal button
 const revealBtn = document.getElementById("unlockBtn");
 if (revealBtn) {
