@@ -859,8 +859,8 @@ function isValidARCFormat(arcNumber) {
   const numericPart = parseInt(match[1], 10);
   const fullNumber = 26000 + numericPart;
 
-  // Check if the number is in range 26001 to 26248
-  return fullNumber >= 26001 && fullNumber <= 26248;
+  // Check if the number is in range 26001 to 26840
+  return fullNumber >= 26001 && fullNumber <= 26840;
 }
 
 // Function to normalize names for comparison
